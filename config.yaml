@@ -1,0 +1,3 @@
+minimum_length: 3
+categories: [市区町村, 駅]
+# Milestone 1: reference defaults; GUI currently uses built-in defaults.
